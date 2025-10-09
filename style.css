@@ -70,7 +70,7 @@ input::placeholder {
     background: #fb7c14;
     color: white;
 }
-@media (max-width: 350px) {
+@media (max-width: 380px) {
     
     .btn{
     width: 45px;
